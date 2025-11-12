@@ -71,7 +71,7 @@ A modern, secure, and responsive user authentication system built with Next.js, 
 4. **Set up the database**
    ```bash
    npx prisma generate
-   npx prisma db push
+   npx prisma migrate dev
    ```
 
 5. **Run the development server**
@@ -82,16 +82,6 @@ A modern, secure, and responsive user authentication system built with Next.js, 
    ```
 
    Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
-
-## Available Scripts
-
-- `dev` - Start the development server
-- `build` - Build the application for production
-- `start` - Start the production server
-- `lint` - Run ESLint
-- `db:generate` - Generate Prisma client
-- `db:push` - Push schema to database
-- `db:studio` - Open Prisma Studio
 
 ## Project Structure
 
